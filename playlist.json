@@ -3,7 +3,6 @@
   "defaultDuration": 15,
   "slides": [
     { "type": "image", "src": "Assets/AlloyPT.jpg", "duration": 10 },
-    { "type": "image", "src": "Assets/MemberHike.jpg", "duration": 25 },
     { "type": "image", "src": "Assets/ReferralPromoV2.jpg", "duration": 15 }
   ]
 }
