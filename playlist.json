@@ -1,4 +1,53 @@
 {
   "version": "v2-mirror",
-  "source": "https://ddrigler.github.io/APT_ST_StudioScreen/playlist.json"
+  "source": "https://ddrigler.github.io/APT_ST_StudioScreen/playlist.json",
+  "_fallback": "slides below are only for tablets still running the old app.js; the new app plays the source playlist",
+  "defaultDuration": 15,
+  "slides": [
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/AlloyPT.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/HolidayGift.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/MM_25_pg1.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/MemberPhotos.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/HHT.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/MM_50_pg1.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/MM_100_pg1.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/Sleigh.jpg",
+      "duration": 15
+    },
+    {
+      "type": "image",
+      "src": "https://ddrigler.github.io/APT_ST_StudioScreen/assets/MM_150_pg1.jpg",
+      "duration": 15
+    }
+  ]
 }

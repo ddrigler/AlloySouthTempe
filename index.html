@@ -21,5 +21,14 @@
     <div id="stage"></div>
     <div id="caption"></div>
     <script src="app.js"></script>
+    <script>
+      // Reload the page every 30 minutes (only when the site answers), so
+      // code changes reach the tablet without anyone touching it.
+      setInterval(() => {
+        fetch("./playlist.json?t=" + Date.now(), { cache: "no-store" })
+          .then(r => { if (r.ok) window.location.reload(); })
+          .catch(() => {});
+      }, 30 * 60 * 1000);
+    </script>
   </body>
 </html>
