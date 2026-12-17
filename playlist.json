@@ -1,8 +1,4 @@
 {
-  "version": "v1-002",
-  "defaultDuration": 15,
-  "slides": [
-    { "type": "image", "src": "Assets/AlloyPT.jpg", "duration": 10 },
-    { "type": "image", "src": "Assets/ReferralPromoV2.jpg", "duration": 15 }
-  ]
+  "version": "v2-mirror",
+  "source": "https://ddrigler.github.io/APT_ST_StudioScreen/playlist.json"
 }
